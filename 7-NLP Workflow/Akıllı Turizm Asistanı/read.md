@@ -1,0 +1,1 @@
+streamlit run streamlit_tourizm_bot.py

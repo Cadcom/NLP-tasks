@@ -1,0 +1,121 @@
+HİZMET VE DANIŞMANLIK SÖZLEŞMESİ
+
+Sözleşme Tarihi: 05 Aralık 2025
+
+1. TARAFLAR
+
+Rol
+
+Adı Soyadı/Unvanı
+
+Adresi
+
+Vergi Dairesi/Numarası (Varsa)
+
+E-posta/Telefon
+
+Hizmet Alan (Müşteri)
+
+Selime Serin
+
+Örnek Mah. Deneme Sok. No: 1/A, İstanbul
+
+Bireysel
+
+selime.serin@mail.com
+
+Hizmet Veren (Danışman)
+
+Cevat Serin
+
+Yeni Mah. Tecrübe Cad. No: 5/B, Ankara
+
+Bireysel
+
+cevat.serin@mail.com
+
+İşbu sözleşmede Selime Serin 'Hizmet Alan' ve Cevat Serin 'Hizmet Veren' olarak anılacaktır. Taraflar birlikte 'Taraflar' olarak adlandırılacaktır.
+
+2. SÖZLEŞMENİN KONUSU
+
+İşbu Sözleşmenin konusu, Hizmet Alan'ın yürüttüğü 'Dijital Dönüşüm Platformu' yazılım projesinin mimari tasarım, teknoloji seçimi ve performans optimizasyonu süreçlerinde, Hizmet Veren tarafından belirlenen kapsamda danışmanlık hizmetinin sunulması ve bu hizmete ilişkin şartlar ile Tarafların hak ve yükümlülüklerinin belirlenmesidir.
+
+3. SÖZLEŞME SÜRESİ
+
+İşbu Sözleşme, Sözleşme Tarihi'nde (05 Aralık 2025) yürürlüğe girecek olup, aksi Taraflarca yazılı olarak kararlaştırılmadıkça veya Sözleşme Madde 10 uyarınca feshedilmedikçe, 3 (Üç) aylık süre boyunca yürürlükte kalacaktır (Sözleşme Bitiş Tarihi: 05 Mart 2026).
+
+4. HİZMET TANIMI VE KAPSAMI (SOW - Scope of Work)
+
+Hizmet Veren, Sözleşme süresi boyunca Hizmet Alan'a aşağıdaki danışmanlık hizmetlerini sağlayacaktır:
+a. Mimari Değerlendirme: Mevcut veya planlanan yazılım mimarisinin (Mikroservis, Monolit vb.) incelenmesi ve risk analizinin yapılması.
+b. Teknoloji Önerisi: Veritabanı, ön yüz (front-end) ve arka yüz (back-end) teknolojilerinin, projenin ölçeklenebilirlik ve sürdürülebilirlik hedeflerine uygunluğu konusunda bağımsız öneriler sunulması.
+c. Optimizasyon Desteği: Haftalık 4 saatlik süreyle, Hizmet Alan'ın yazılım geliştirme ekibine yüksek seviyeli mimari kararlar ve performans iyileştirme stratejileri konusunda rehberlik edilmesi.
+d. Raporlama: Her ay sonunda, gerçekleştirilen faaliyetler ve sunulan kritik önerileri içeren yazılı bir ilerleme raporunun Hizmet Alan'a sunulması.
+e. Hariç Tutulanlar: Kod yazımı, detaylı hata ayıklama (debugging) ve projenin günlük yönetim (scrum master/product owner) görevleri bu kapsamın dışındadır.
+
+5. ÜCRET VE ÖDEME ŞARTLARI
+
+5.1. Ücret: Hizmet Alan, Madde 4'te tanımlanan hizmetler karşılığında Hizmet Veren'e aylık net 25.000 TL (Yirmibeş Bin Türk Lirası) danışmanlık ücreti ödeyecektir. Bu ücrete KDV dahil değildir ve yürürlükteki yasal vergi oranları ayrıca uygulanacaktır.
+
+5.2. Ödeme Periyodu: Ödemeler, Hizmet Veren'in aylık faaliyet raporunu (Madde 4.d) sunmasını takiben 7 (Yedi) iş günü içinde Hizmet Alan tarafından, Hizmet Veren'in bildireceği banka hesabına yapılacaktır.
+
+5.3. Gecikme Faizi: Ödemenin Madde 5.2'de belirtilen sürede yapılmaması halinde, Hizmet Veren'e, gecikilen her gün için yasal temerrüt faizi oranında faiz uygulama hakkı doğacaktır.
+
+6. TARAFLARIN YÜKÜMLÜLÜKLERİ
+
+6.1. Hizmet Veren'in Yükümlülükleri:
+a. Hizmetlerini mesleki özen ve titizlikle, güncel teknoloji bilgisine uygun olarak gerçekleştirmek.
+b. Danışmanlık faaliyetlerini Hizmet Alan'ın iş süreçlerini aksatmayacak şekilde yürütmek.
+c. Hizmet Alan'a ait ticari sırları ve gizli bilgileri, Sözleşmenin bitiminden sonra dahi süresiz olarak korumak.
+
+6.2. Hizmet Alan'ın Yükümlülükleri:
+a. Hizmet Veren'in görevini ifa etmesi için gerekli tüm bilgi, belge ve erişim izinlerini (teknik dökümantasyon, mimari şemalar vb.) zamanında ve eksiksiz olarak sağlamak.
+b. Hizmet Veren'e, kararlaştırılan toplantı ve çalışma ortamlarını sunmak.
+c. Sözleşme uyarınca belirlenen ücreti zamanında ödemek.
+
+Bu, Sözleşmenin Birinci Sayfasının sonudur.
+
+7. GİZLİLİK (Devamı)
+
+Taraflar, işbu Sözleşme'nin ifası sırasında diğer Taraf'a ait öğrenecekleri tüm ticari sırlar, yazılımlar, know-how, finansal bilgiler, teknik veriler ve müşteri listeleri dahil ancak bunlarla sınırlı olmamak üzere tüm bilgilerin 'Gizli Bilgi' olduğunu kabul ve taahhüt eder. Gizli Bilgiler, diğer Taraf'ın yazılı izni olmadan üçüncü kişilere açıklanamaz veya Sözleşme amacı dışında kullanılamaz. Bu yükümlülük, Sözleşme'nin herhangi bir nedenle sona ermesinden sonra da süresiz olarak devam edecektir.
+
+8. FİKRİ MÜLKİYET HAKLARI (IP)
+
+8.1. Mevcut Fikri Mülkiyet: Sözleşme öncesinde Taraflara ait olan tüm fikri mülkiyet hakları (yazılımlar, ticari markalar, patentler vb.) ilgili Taraf'a ait olmaya devam edecektir.
+
+8.2. Yeni Fikri Mülkiyet: Hizmet Veren tarafından Sözleşme süresi içinde ve Sözleşme konusu hizmetlerin ifası kapsamında geliştirilen, oluşturulan veya ortaya çıkarılan tüm mimari tasarımlar, teknik raporlar, kavramsal modeller, algoritma önerileri ve her türlü fikri çıktı (birlikte "Eserler" olarak anılacaktır) üzerindeki her türlü telif hakkı, patent ve diğer fikri mülkiyet hakları, ücretin tamamının ödenmesi koşuluyla, işbu Sözleşme ile herhangi bir ek işleme gerek kalmaksızın tamamen ve münhasıran Hizmet Alan'a devredilmiş sayılacaktır. Hizmet Alan, bu Eserleri dilediği gibi kullanma, değiştirme, çoğaltma ve üçüncü kişilere devretme hakkına sahip olacaktır. Hizmet Veren bu haklardan herhangi bir talepte bulunmayacağını kabul ve taahhüt eder.
+
+9. SÖZLEŞMENİN FESHİ
+
+9.1. Haklı Nedenlerle Fesih: Aşağıdaki hallerde Taraflar, 7 (Yedi) günlük yazılı ihbar süresi vererek Sözleşmeyi derhal feshetme hakkına sahiptir:
+a. Diğer Tarafın bu Sözleşme'den doğan temel yükümlülüklerini (özellikle ödeme ve gizlilik yükümlülükleri) ihlal etmesi.
+b. Diğer Taraf hakkında iflas, konkordato ilan edilmesi veya tasfiyesine karar verilmesi.
+c. Hizmet Veren'in, Hizmet Alan'ın yazılı uyarılarına rağmen Madde 4'teki hizmetleri makul bir süre içinde yerine getirmemesi veya sürekli olarak kalitesiz hizmet sunması.
+
+9.2. İhbarla Fesih: Taraflar, herhangi bir gerekçe göstermeksizin, diğer Tarafa 30 (Otuz) takvim günü önceden yazılı bildirimde bulunmak suretiyle Sözleşmeyi feshedebilir. Bu durumda, sadece fesih tarihine kadar ifa edilen hizmetlerin ücreti ödenecektir.
+
+10. UYUŞMAZLIKLARIN ÇÖZÜMÜ VE YETKİLİ MAHKEME
+
+İşbu Sözleşme'nin uygulanmasından doğacak her türlü uyuşmazlık, öncelikle Taraflar arasında iyi niyetle müzakere yoluyla çözülmeye çalışılacaktır. Müzakerelere rağmen çözülemeyen uyuşmazlıklarda, İstanbul (Çağlayan) Mahkemeleri ve İcra Daireleri yetkili ve görevlidir.
+
+11. TEBLİGAT ADRESLERİ
+
+Tarafların Madde 1'de belirtilen adresleri, yasal tebligat adresleri olup, bu adreslere yapılacak tebligatlar yasal olarak geçerli kabul edilecektir. Adres değişiklikleri, diğer Tarafa 7 (Yedi) gün içinde yazılı olarak bildirilmediği takdirde, eski adrese yapılan tebligat geçerli sayılacaktır.
+
+12. YÜRÜRLÜK
+
+İşbu Sözleşme, 12 (On İki) Madde ve 2 (İki) sayfadan ibaret olup, Taraflarca tam olarak okunmuş ve anlamları kabul edilerek 05 Aralık 2025 tarihinde iki nüsha olarak imza altına alınmıştır.
+
+HİZMET ALAN
+
+HİZMET VEREN
+
+Selime Serin
+
+Cevat Serin
+
+İmza:
+
+İmza:
+
+Bu, Sözleşmenin İkinci ve Son Sayfasıdır.
